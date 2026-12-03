@@ -30,8 +30,8 @@
       "Pedimos carinhosamente às convidadas que evitem vestidos brancos, off-white ou em tonalidades muito semelhantes ao branco, reservando essas cores para a noiva."
     ],
     [
-      "05 — Verde oliva para as madrinhas",
-      "O verde oliva foi escolhido especialmente para nossas madrinhas.<br/>Pedimos às demais convidadas que, se possível, optem por outras tonalidades.<br/><i>Orientação provisória, sujeita à confirmação.</i>"
+      "05 — Tons terrosos para o cortejo",
+      "Escolhemos uma paleta especial em tons de marrom e suas variações para os trajes dos nossos padrinhos e madrinhas."
     ],
     [
       "06 — Código de vestimenta",
@@ -86,48 +86,22 @@
     "padrinhos": {
       "titulo": "Queridos padrinhos",
       "texto": "Deus colocou pessoas especiais em nossa caminhada, e vocês fazem parte da nossa história. É uma alegria contar com vocês como testemunhas da nossa união e companheiros desta nova etapa de nossas vidas.",
-      "traje": "Terno preto, camisa social branca, gravata verde oliva e sapatos sociais pretos. A gravata acompanhará a tonalidade definitiva dos vestidos das madrinhas.",
-      "cores": [
-        {
-          "nome": "Preto",
-          "hex": "#181818"
-        },
-        {
-          "nome": "Branco",
-          "hex": "#FFFFFF"
-        },
-        {
-          "nome": "Verde oliva",
-          "hex": "#737B49"
-        }
-      ],
+      "traje": "Terno preto, camisa social branca, gravata em tons de marrom, sapatos sociais e cinto social.",
       "chegada": null,
       "ensaio": null,
       "cortejo": null,
-      "observacoes": null
+      "observacoes": null,
+      "alt": "Ilustração de terno preto, camisa branca, gravata marrom e sapatos sociais pretos",
+      "paletaTitulo": "Tons de referência para as gravatas",
+      "detalhes": [
+        "Para harmonizar com os vestidos das madrinhas, escolhemos gravatas em tons de marrom. Sempre que possível, a gravata pode acompanhar o tom do vestido da madrinha. Essa combinação ainda é uma proposta."
+      ],
+      "calcado": "A referência principal é sapato social preto. Sapato social marrom café ou chocolate, com cinto marrom correspondente, é uma alternativa em avaliação. Aguarde a confirmação antes de comprar."
     },
     "madrinhas": {
       "titulo": "Queridas madrinhas",
       "texto": "Vocês ocupam um lugar especial em nossos corações e fazem parte da nossa caminhada. É uma alegria ter vocês conosco diante de Deus no dia em que firmaremos nossa aliança de amor.",
-      "traje": "Vestidos em verde oliva. As amostras são referências para avaliação. A tonalidade definitiva, o comprimento e os modelos serão confirmados.",
-      "cores": [
-        {
-          "nome": "Oliva escuro",
-          "hex": "#555C36"
-        },
-        {
-          "nome": "Oliva clássico",
-          "hex": "#737B49"
-        },
-        {
-          "nome": "Oliva médio",
-          "hex": "#858C59"
-        },
-        {
-          "nome": "Oliva suave",
-          "hex": "#969B72"
-        }
-      ],
+      "traje": "Vestidos em tons terrosos, com predominância de marrom e suas variações. A tonalidade definitiva, o comprimento e os modelos serão confirmados.",
       "tonalidade": null,
       "comprimento": null,
       "modelo": null,
@@ -135,7 +109,54 @@
       "chegada": null,
       "ensaio": null,
       "cortejo": null,
-      "observacoes": null
+      "observacoes": null,
+      "alt": "Ilustrações de vestidos de madrinhas em chocolate, caramelo e capuccino",
+      "paletaTitulo": "Tons de referência para os vestidos",
+      "detalhes": [
+        "Escolham a tonalidade conforme as orientações definitivas dos noivos. Pedimos que evitem os tons próximos ao branco ou off-white, reservados à noiva.",
+        "Agradecemos por fazerem parte deste momento. Com carinho, Maria & Kaio."
+      ]
     }
-  }
+  },
+  "versao": "4.2",
+  "paletaCortejo": [
+    {
+      "nome": "Chocolate",
+      "hex": "#56382D"
+    },
+    {
+      "nome": "Café",
+      "hex": "#6F4E37"
+    },
+    {
+      "nome": "Mocha",
+      "hex": "#967259"
+    },
+    {
+      "nome": "Caramelo",
+      "hex": "#B27A4C"
+    },
+    {
+      "nome": "Capuccino",
+      "hex": "#B69A83"
+    },
+    {
+      "nome": "Taupe",
+      "hex": "#9C897C"
+    },
+    {
+      "nome": "Bege amendoado",
+      "hex": "#C6AF92"
+    },
+    {
+      "nome": "Champanhe dourado",
+      "hex": "#C9AC7E"
+    }
+  ],
+  "paletaCortejoComplementar": {
+    "nome": "Bege areia",
+    "hex": "#D2BCA3"
+  },
+  "notaPaletaCortejo": "As tonalidades são referências e podem variar conforme o tecido, a iluminação e a tela.",
+  "orientacaoComplementarCortejo": null
 }

@@ -106,3 +106,7 @@ footer .nav{text-decoration:underline;text-underline-offset:.25em}
 #audio-toggle{display:grid;place-items:center;position:fixed;z-index:10;top:max(10px,env(safe-area-inset-top));right:max(10px,env(safe-area-inset-right));width:44px;height:44px;padding:0;background:var(--paper);color:var(--olive);border:1px solid var(--line);box-shadow:0 2px 8px #424b3025}
 .audio-status:not(:empty){position:fixed;z-index:10;top:60px;right:12px;max-width:min(80vw,270px);background:var(--paper);padding:.4rem .8rem;border:1px solid var(--line);border-radius:8px;font: .88rem/1.5 system-ui,sans-serif}
 .nav:active,.gift-row:active,#audio-toggle:active{background:var(--champagne)}
+.palette-title{margin:1.5rem 0 .75rem}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem .35rem;max-width:430px;margin-inline:auto}
+.swatches li{width:auto;min-width:0;overflow-wrap:anywhere;font-size:.78rem}
+.swatches span{width:clamp(34px,10vw,46px);height:clamp(34px,10vw,46px)}

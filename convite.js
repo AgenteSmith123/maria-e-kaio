@@ -1,5 +1,5 @@
-import {setupAudio, countdownText} from './experiencia.js';
-import {icon, normalize, copyText} from './componentes.js';
+import {setupAudio, countdownText} from './experiencia.js?v=4.2';
+import {icon, normalize, copyText} from './componentes.js?v=4.2';
 
 const app = document.querySelector('#app');
 const load = async path => {
@@ -14,7 +14,7 @@ const row = (route, title, detail, glyph) => `<button class="gift-row" type="but
 const foot = (...items) => `<footer>${items.join('')}</footer>`;
 
 async function init() {
- const [c,catalog] = await Promise.all([load('./config.json'),load('./enxoval.json')]);
+ const [c,catalog] = await Promise.all([load('./config.json?v=4.2'),load('./enxoval.json?v=4.2')]);
  const home = () => go('invitation','Voltar ao convite');
  const gifts = () => go('gifts','Voltar aos presentes');
  const eventDate = new Date(c.dataISO);
@@ -32,9 +32,12 @@ async function init() {
   const labels = {chegada:'Chegada',ensaio:'Ensaio',cortejo:'Cortejo',observacoes:'Observações',tonalidade:'Tonalidade',comprimento:'Comprimento',modelo:'Modelo',acessorios:'Acessórios'};
   const extras = Object.entries(labels).filter(([field])=>data[field]);
   return `${title(esc(data.titulo))}<p>${esc(data.texto)}</p>
-  <img class="attire" src="assets/${key}.webp" alt="${key==='padrinhos'?'Ilustração de terno preto, camisa branca, gravata verde oliva e sapatos pretos':'Ilustrações de vestidos em verde oliva'}">
-  <h2>Traje provisório</h2><p>${esc(data.traje)}</p>
-  <ul class="swatches">${data.cores.map(({nome,hex})=>`<li><span style="background:${esc(hex)}" aria-hidden="true"></span>${esc(nome)}</li>`).join('')}</ul>
+  <img class="attire" src="assets/${key}.webp?v=4.2" alt="${esc(data.alt)}">
+  <h2>Traje do cortejo</h2><p>${esc(data.traje)}</p>
+  ${data.detalhes.map(detail=>`<p>${esc(detail)}</p>`).join('')}
+  ${data.calcado?`<p class="note">${esc(data.calcado)}</p>`:''}
+  <h2 class="palette-title">${esc(data.paletaTitulo)}</h2>
+  <ul class="swatches">${c.paletaCortejo.map(({nome,hex})=>`<li><span style="background:${esc(hex)}" aria-hidden="true"></span>${esc(nome)}</li>`).join('')}</ul><p class="note">${esc(c.notaPaletaCortejo)}</p>
   ${extras.length?`<dl class="attire-details">${extras.map(([field,label])=>`<dt>${label}</dt><dd>${esc(data[field])}</dd>`).join('')}</dl>`:''}${foot(guideHome(),home())}`;
  };
  setupAudio(c.trilha);
@@ -49,7 +52,7 @@ async function init() {
   'guest-guide': () => `${title('Orientações')}<nav aria-label="Escolha as orientações">${row('guest-general','Todos os convidados','Informações para o dia da celebração','people')}${row('padrinhos','Padrinhos','Traje e orientações especiais','rings')}${row('madrinhas','Madrinhas','Traje e referências de tons','dress')}</nav>${foot(home())}`,
   padrinhos: () => special('padrinhos'),
   madrinhas: () => special('madrinhas'),
-  'guest-general': () => `${title('Orientações aos convidados')}<p>${fill(c.manual_intro)}</p><ol class="guide">${c.manual.map(([heading,body],i)=>`<li><span class="medal">${icon(['check','people','clock','dress','dress','dress','phone','rings'][i])}</span><div><h2>${esc(heading.split('—').at(-1).trim())}</h2><p>${fill(body.replace(/<\/?i>/g,''))}</p>${i===5?'<img src="assets/trajes.webp" width="900" height="600" alt="Três exemplos de traje esporte fino: camisa com alfaiataria, vestido midi e macacão"><p><strong>Masculino.</strong> Camisa social, calça de alfaiataria e calçados apropriados. Blazer e gravata opcionais.</p><p><strong>Feminino.</strong> Vestidos midi ou longos, conjuntos elegantes ou macacões de alfaiataria com calçados apropriados.</p>':''}</div></li>`).join('')}</ol><p class="script closing">${esc(c.casal)}</p>${foot(external(c.rsvp,'Confirmar presença'),external(c.whatsapp,'WhatsApp'),guideHome(),home())}`
+  'guest-general': () => `${title('Orientações aos convidados')}<p>${fill(c.manual_intro)}</p><ol class="guide">${c.manual.map(([heading,body],i)=>`<li><span class="medal">${icon(['check','people','clock','dress','dress','dress','phone','rings'][i])}</span><div><h2>${esc(heading.split('—').at(-1).trim())}</h2><p>${fill(body.replace(/<\/?i>/g,''))}</p>${i===4&&c.orientacaoComplementarCortejo?`<p>${esc(c.orientacaoComplementarCortejo)}</p>`:''}${i===5?'<img src="assets/trajes.webp" width="900" height="600" alt="Três exemplos de traje esporte fino: camisa com alfaiataria, vestido midi e macacão"><p><strong>Masculino.</strong> Camisa social, calça de alfaiataria e calçados apropriados. Blazer e gravata opcionais.</p><p><strong>Feminino.</strong> Vestidos midi ou longos, conjuntos elegantes ou macacões de alfaiataria com calçados apropriados.</p>':''}</div></li>`).join('')}</ol><p class="script closing">${esc(c.casal)}</p>${foot(external(c.rsvp,'Confirmar presença'),external(c.whatsapp,'WhatsApp'),guideHome(),home())}`
  };
 
  let serial=0, current=null, opening=null, timer=null;
