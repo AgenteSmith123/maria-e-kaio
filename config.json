@@ -1,0 +1,141 @@
+{
+  "prazo": "1º de janeiro de 2027",
+  "local": "Chácara Recanto do Orlando",
+  "rsvp": "https://noivos.casar.com/kaio-e-maria-2027-01-30/#rsvp",
+  "lista": "https://noivos.casar.com/kaio-e-maria-2027-01-30/#presentes",
+  "maps": "https://maps.app.goo.gl/8q8wv4KEHskZ4zVp9",
+  "waze": "https://waze.com/ul?ll=-23.7950156%2C-46.8157342&navigate=yes",
+  "whatsapp": "https://wa.me/5511996788195",
+  "convite": "Com imensa alegria, convidamos você para testemunhar nossa união e celebrar conosco o início de uma nova história de amor, fé e cumplicidade.",
+  "pontualidade": "Para que todos possam participar da cerimônia desde o início, recomendamos a chegada com 30 minutos de antecedência, preferencialmente às {chegada}.<br/><br/>Pedimos carinhosamente que se programem com antecedência, considerando o tempo de deslocamento até o local.<br/><br/>Nossa programação seguirá os horários estabelecidos, e será muito especial contar com a presença de vocês desde o primeiro momento.",
+  "presentes_intro": "A presença de cada um de vocês em nosso grande dia é, sem dúvidas, o maior presente que poderíamos receber.<br/><br/>Mas, para aqueles que desejarem nos presentear e contribuir com o início desta nova etapa de nossas vidas, disponibilizamos algumas opções com muito carinho.",
+  "lista_texto": "Também preparamos uma lista virtual de presentes em nosso site de casamento, com sugestões especiais para o início da nossa vida a dois.",
+  "fisicos": "Caso prefiram nos presentear pessoalmente, os presentes poderão ser entregues no local da celebração, no dia do casamento.",
+  "manual_intro": "Preparamos cada detalhe deste dia com muito amor e carinho. Para que nossa celebração seja ainda mais especial, contamos com a colaboração de vocês.",
+  "manual": [
+    [
+      "01 — Confirme sua presença",
+      "Sua confirmação é muito importante para a organização do nosso casamento.<br/>Pedimos gentilmente que confirme sua presença assim que possível, através do botão disponível em nosso convite ou em nosso site de casamento.<br/>Prazo para confirmação: {prazo}.<br/>Confirme apenas se realmente puder comparecer. Caso ocorra algum imprevisto após a confirmação, pedimos que nos comunique."
+    ],
+    [
+      "02 — Respeite o convite",
+      "Nosso casamento foi cuidadosamente planejado para receber pessoas especiais em nossas vidas.<br/>Pedimos que respeitem os nomes e acompanhantes contemplados no convite, pois a recepção será organizada de acordo com nossa lista de convidados."
+    ],
+    [
+      "03 — Seja pontual",
+      "O horário oficial do nosso casamento é às {oficial}.<br/>Recomendamos a chegada às {chegada}, para que todos possam se acomodar tranquilamente e acompanhar a cerimônia desde o início.<br/>Pedimos que se programem com antecedência, pois nossa programação seguirá os horários estabelecidos."
+    ],
+    [
+      "04 — Branco é exclusivo da noiva",
+      "Pedimos carinhosamente às convidadas que evitem vestidos brancos, off-white ou em tonalidades muito semelhantes ao branco, reservando essas cores para a noiva."
+    ],
+    [
+      "05 — Verde oliva para as madrinhas",
+      "O verde oliva foi escolhido especialmente para nossas madrinhas.<br/>Pedimos às demais convidadas que, se possível, optem por outras tonalidades.<br/><i>Orientação provisória, sujeita à confirmação.</i>"
+    ],
+    [
+      "06 — Código de vestimenta",
+      "O traje escolhido para nossa celebração é o esporte fino.<br/>Escolham uma roupa elegante, confortável e apropriada para celebrar esse momento tão especial conosco."
+    ],
+    [
+      "07 — Durante a cerimônia",
+      "Pedimos que mantenham os celulares no modo silencioso e tenham cuidado para não obstruir o trabalho dos profissionais responsáveis pela fotografia e filmagem."
+    ],
+    [
+      "08 — Celebrem conosco",
+      "Aproveitem cada momento, compartilhem nossa alegria e celebrem conosco essa nova etapa de nossas vidas.<br/>Que este seja um dia de amor, união, alegria e gratidão a Deus.<br/>A presença de vocês tornará nossa celebração ainda mais especial."
+    ]
+  ],
+  "pix": {
+    "payload": "00020126580014BR.GOV.BCB.PIX01360e3bfdc0-e6a0-47dd-a6d6-025f50c328c65204000053039865802BR5925Kaio Giovanne Loprete Dia6009SAO PAULO62140510GJvDYW6MaI6304EA07",
+    "chave": "0e3bfdc0-e6a0-47dd-a6d6-025f50c328c6",
+    "titular": "Kaio Giovanne Loprete Dias",
+    "crc": "EA07"
+  },
+  "horarios": {
+    "chegada": "12h30"
+  },
+  "foto": "assets/foto.png",
+  "paleta": {
+    "olive": "#424B30",
+    "sage": "#737B49",
+    "paper": "#FAF8F2",
+    "gold": "#C3A56B",
+    "beige": "#E9DFD0"
+  },
+  "casal": "Maria & Kaio",
+  "localidade": "Embu-Guaçu — SP",
+  "bairro": "Santa Isabel",
+  "cep": "06910-070",
+  "dataISO": "2027-01-30T13:00:00-03:00",
+  "traje": "Esporte fino",
+  "versiculo": "Assim, já não são dois, mas uma só carne. Portanto, o que Deus ajuntou não o separe o homem.",
+  "referencia": "Mateus 19:6",
+  "telefone": "(11) 99678-8195",
+  "revisao": true,
+  "contador": true,
+  "trilha": {
+    "src": null,
+    "loop": true,
+    "volume": 0.35
+  },
+  "urlPublica": "https://agentesmith123.github.io/maria-e-kaio/",
+  "pixCodigo": true,
+  "pixValidado": true,
+  "orientacoesEspeciais": {
+    "padrinhos": {
+      "titulo": "Queridos padrinhos",
+      "texto": "Deus colocou pessoas especiais em nossa caminhada, e vocês fazem parte da nossa história. É uma alegria contar com vocês como testemunhas da nossa união e companheiros desta nova etapa de nossas vidas.",
+      "traje": "Terno preto, camisa social branca, gravata verde oliva e sapatos sociais pretos. A gravata acompanhará a tonalidade definitiva dos vestidos das madrinhas.",
+      "cores": [
+        {
+          "nome": "Preto",
+          "hex": "#181818"
+        },
+        {
+          "nome": "Branco",
+          "hex": "#FFFFFF"
+        },
+        {
+          "nome": "Verde oliva",
+          "hex": "#737B49"
+        }
+      ],
+      "chegada": null,
+      "ensaio": null,
+      "cortejo": null,
+      "observacoes": null
+    },
+    "madrinhas": {
+      "titulo": "Queridas madrinhas",
+      "texto": "Vocês ocupam um lugar especial em nossos corações e fazem parte da nossa caminhada. É uma alegria ter vocês conosco diante de Deus no dia em que firmaremos nossa aliança de amor.",
+      "traje": "Vestidos em verde oliva. As amostras são referências para avaliação. A tonalidade definitiva, o comprimento e os modelos serão confirmados.",
+      "cores": [
+        {
+          "nome": "Oliva escuro",
+          "hex": "#555C36"
+        },
+        {
+          "nome": "Oliva clássico",
+          "hex": "#737B49"
+        },
+        {
+          "nome": "Oliva médio",
+          "hex": "#858C59"
+        },
+        {
+          "nome": "Oliva suave",
+          "hex": "#969B72"
+        }
+      ],
+      "tonalidade": null,
+      "comprimento": null,
+      "modelo": null,
+      "acessorios": null,
+      "chegada": null,
+      "ensaio": null,
+      "cortejo": null,
+      "observacoes": null
+    }
+  }
+}

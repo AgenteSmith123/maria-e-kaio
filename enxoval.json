@@ -1,0 +1,704 @@
+[
+  {
+    "id": "living",
+    "nome": "Sala de estar",
+    "itens": [
+      {
+        "id": "1-01",
+        "nome": "Tapete",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-02",
+        "nome": "Cortinas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-03",
+        "nome": "Varão",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-04",
+        "nome": "Almofadas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-05",
+        "nome": "Quadros",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-06",
+        "nome": "Manta de sofá",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-07",
+        "nome": "Planta decorativa",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-08",
+        "nome": "Prateleira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "1-09",
+        "nome": "Cadeiras",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      }
+    ]
+  },
+  {
+    "id": "bedroom",
+    "nome": "Quarto do casal",
+    "itens": [
+      {
+        "id": "2-01",
+        "nome": "Travesseiros",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-02",
+        "nome": "Jogos de cama",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-03",
+        "nome": "Lençol",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-04",
+        "nome": "Fronhas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-05",
+        "nome": "Cobertor",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-06",
+        "nome": "Edredom",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-07",
+        "nome": "Cortinas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-08",
+        "nome": "Tapete",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-09",
+        "nome": "Saia de cama",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-10",
+        "nome": "Cesto",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-11",
+        "nome": "Toalhas de rosto",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-12",
+        "nome": "Ventilador",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-13",
+        "nome": "Cabides",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-14",
+        "nome": "Varão",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-15",
+        "nome": "Secador de cabelo",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-16",
+        "nome": "Sapateira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-17",
+        "nome": "Ferro de passar roupa",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "2-18",
+        "nome": "Tábua de passar roupa",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      }
+    ]
+  },
+  {
+    "id": "kitchen",
+    "nome": "Cozinha",
+    "itens": [
+      {
+        "id": "3-01",
+        "nome": "Panelas antiaderentes",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-02",
+        "nome": "Frigideiras",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-03",
+        "nome": "Talheres (colheres, garfos e facas)",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-04",
+        "nome": "Pratos",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-05",
+        "nome": "Faca de grande porte",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-06",
+        "nome": "Espátula de silicone",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-07",
+        "nome": "Concha de silicone",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-08",
+        "nome": "Air fryer",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-09",
+        "nome": "Potes organizadores para arroz, feijão e outros alimentos",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-10",
+        "nome": "Copos",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-11",
+        "nome": "Xícaras",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-12",
+        "nome": "Lixeira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-13",
+        "nome": "Escorredor de louça",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-14",
+        "nome": "Rodinho de pia",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-15",
+        "nome": "Pano de prato",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-16",
+        "nome": "Liquidificador",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-17",
+        "nome": "Sanduicheira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-18",
+        "nome": "Fruteira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-19",
+        "nome": "Tupperware",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-20",
+        "nome": "Travessa",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-21",
+        "nome": "Tábua de cortar carne",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-22",
+        "nome": "Churrasqueira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-23",
+        "nome": "Peneira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-24",
+        "nome": "Abridor de lata",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-25",
+        "nome": "Taças",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-26",
+        "nome": "Boleira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-27",
+        "nome": "Descascador de legumes",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-28",
+        "nome": "Triturador elétrico",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-29",
+        "nome": "Kit pia (3 peças)",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-30",
+        "nome": "Escorredor",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-31",
+        "nome": "Ralador",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-32",
+        "nome": "Porta-temperos",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-33",
+        "nome": "Batedeira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-34",
+        "nome": "Fouet",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-35",
+        "nome": "Tesoura de cozinha",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-36",
+        "nome": "Luvas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-37",
+        "nome": "Formas de bolo",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-38",
+        "nome": "Garrafa de café",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-39",
+        "nome": "Pilão",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-40",
+        "nome": "Tigelas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-41",
+        "nome": "Garrafa de água",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-42",
+        "nome": "Descanso de panelas",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-43",
+        "nome": "Toalha de mesa",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "3-44",
+        "nome": "Saladeira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      }
+    ]
+  },
+  {
+    "id": "bathroom",
+    "nome": "Banheiro",
+    "itens": [
+      {
+        "id": "4-01",
+        "nome": "Espelho com armário",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-02",
+        "nome": "Lixeira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-03",
+        "nome": "Chuveiro Lorenzetti grande, com bom aquecimento",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-04",
+        "nome": "Saboneteira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-05",
+        "nome": "Porta-sabonete líquido",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-06",
+        "nome": "Escova sanitária",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "4-07",
+        "nome": "Suporte para shampoo e sabonete",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      }
+    ]
+  },
+  {
+    "id": "utilities",
+    "nome": "Serviços gerais",
+    "itens": [
+      {
+        "id": "5-01",
+        "nome": "Vassouras",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-02",
+        "nome": "Rodo",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-03",
+        "nome": "Pano de chão",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-04",
+        "nome": "Pá",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-05",
+        "nome": "Baldes",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-06",
+        "nome": "Bacia",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-07",
+        "nome": "Corda de varal",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-08",
+        "nome": "Prendedores",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-09",
+        "nome": "Kits de tapetes",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-10",
+        "nome": "Escova",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-11",
+        "nome": "Tampinha de pia",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-12",
+        "nome": "Mangueira",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-13",
+        "nome": "Panos multiuso de microfibra",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-14",
+        "nome": "Chaves de fenda e Phillips",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-15",
+        "nome": "Alicates",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-16",
+        "nome": "Martelo",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-17",
+        "nome": "Trena",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      },
+      {
+        "id": "5-18",
+        "nome": "Estilete",
+        "disponibilidade": null,
+        "quantidade": null,
+        "reserva": null
+      }
+    ]
+  }
+]
