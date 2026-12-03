@@ -75,7 +75,7 @@
   "revisao": true,
   "contador": true,
   "trilha": {
-    "src": null,
+    "src": "./grande-foi-a-guerra.mp3",
     "loop": true,
     "volume": 0.35
   },
