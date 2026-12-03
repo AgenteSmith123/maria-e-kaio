@@ -1,5 +1,5 @@
 {
-  "prazo": "1º de janeiro de 2027",
+  "prazo": "15 de janeiro de 2027",
   "local": "Chácara Recanto do Orlando",
   "rsvp": "https://noivos.casar.com/kaio-e-maria-2027-01-30/#rsvp",
   "lista": "https://noivos.casar.com/kaio-e-maria-2027-01-30/#presentes",
@@ -15,7 +15,7 @@
   "manual": [
     [
       "01 — Confirme sua presença",
-      "Sua confirmação é muito importante para a organização do nosso casamento.<br/>Pedimos gentilmente que confirme sua presença assim que possível, através do botão disponível em nosso convite ou em nosso site de casamento.<br/>Prazo para confirmação: {prazo}.<br/>Confirme apenas se realmente puder comparecer. Caso ocorra algum imprevisto após a confirmação, pedimos que nos comunique."
+      "Sua confirmação é muito importante para que possamos organizar cada detalhe do nosso grande dia.<br/><br/>Pedimos carinhosamente que confirme sua presença assim que possível, através do nosso site de casamento.<br/><br/>Prazo para confirmação: {prazo}.<br/><br/>Confirme apenas se realmente puder comparecer. Caso ocorra algum imprevisto após a confirmação, pedimos que nos comunique."
     ],
     [
       "02 — Respeite o convite",
@@ -30,12 +30,12 @@
       "Pedimos carinhosamente às convidadas que evitem vestidos brancos, off-white ou em tonalidades muito semelhantes ao branco, reservando essas cores para a noiva."
     ],
     [
-      "05 — Tons terrosos para o cortejo",
+      "05 — Tons terrosos reservados ao cortejo",
       "Escolhemos uma paleta especial em tons de marrom e suas variações para os trajes dos nossos padrinhos e madrinhas."
     ],
     [
-      "06 — Código de vestimenta",
-      "O traje escolhido para nossa celebração é o esporte fino.<br/>Escolham uma roupa elegante, confortável e apropriada para celebrar esse momento tão especial conosco."
+      "06 — Código de vestimenta — Esporte fino sugerido",
+      "Para nossa celebração, sugerimos o traje esporte fino, valorizando a elegância e o conforto.<br/><br/>Entretanto, essa é apenas uma recomendação, e não uma exigência. Caso não possua esse tipo de vestimenta, sinta-se à vontade para comparecer com uma roupa que tenha, escolhendo algo confortável e apropriado para a ocasião.<br/><br/>O mais importante para nós é a sua presença e a alegria de compartilhar esse momento especial ao seu lado."
     ],
     [
       "07 — Durante a cerimônia",
@@ -55,7 +55,7 @@
   "horarios": {
     "chegada": "12h30"
   },
-  "foto": "assets/foto.png",
+  "foto": "assets/foto.webp",
   "paleta": {
     "olive": "#424B30",
     "sage": "#737B49",
@@ -68,7 +68,7 @@
   "bairro": "Santa Isabel",
   "cep": "06910-070",
   "dataISO": "2027-01-30T13:00:00-03:00",
-  "traje": "Esporte fino",
+  "traje": "Esporte fino sugerido",
   "versiculo": "Assim, já não são dois, mas uma só carne. Portanto, o que Deus ajuntou não o separe o homem.",
   "referencia": "Mateus 19:6",
   "telefone": "(11) 99678-8195",
@@ -118,7 +118,7 @@
       ]
     }
   },
-  "versao": "4.2",
+  "versao": "4.4",
   "paletaCortejo": [
     {
       "nome": "Chocolate",
@@ -158,5 +158,6 @@
     "hex": "#D2BCA3"
   },
   "notaPaletaCortejo": "As tonalidades são referências e podem variar conforme o tecido, a iluminação e a tela.",
-  "orientacaoComplementarCortejo": null
+  "orientacaoComplementarCortejo": "Para preservar a identidade visual do cortejo e facilitar a identificação dos padrinhos e madrinhas, pedimos carinhosamente aos demais convidados que não utilizem roupas em tons de marrom ou nas tonalidades terrosas da paleta apresentada. Agradecemos a compreensão e a colaboração de todos!",
+  "prazoProvisorio": false
 }

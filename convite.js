@@ -1,5 +1,5 @@
-import {setupAudio, countdownText} from './experiencia.js?v=4.2';
-import {icon, normalize, copyText} from './componentes.js?v=4.2';
+import {setupAudio, countdownText} from './experiencia.js?v=4.4';
+import {icon, normalize, copyText} from './componentes.js?v=4.4';
 
 const app = document.querySelector('#app');
 const load = async path => {
@@ -14,7 +14,7 @@ const row = (route, title, detail, glyph) => `<button class="gift-row" type="but
 const foot = (...items) => `<footer>${items.join('')}</footer>`;
 
 async function init() {
- const [c,catalog] = await Promise.all([load('./config.json?v=4.2'),load('./enxoval.json?v=4.2')]);
+ const [c,catalog] = await Promise.all([load('./config.json?v=4.4'),load('./enxoval.json?v=4.4')]);
  const home = () => go('invitation','Voltar ao convite');
  const gifts = () => go('gifts','Voltar aos presentes');
  const eventDate = new Date(c.dataISO);
@@ -32,7 +32,7 @@ async function init() {
   const labels = {chegada:'Chegada',ensaio:'Ensaio',cortejo:'Cortejo',observacoes:'Observações',tonalidade:'Tonalidade',comprimento:'Comprimento',modelo:'Modelo',acessorios:'Acessórios'};
   const extras = Object.entries(labels).filter(([field])=>data[field]);
   return `${title(esc(data.titulo))}<p>${esc(data.texto)}</p>
-  <img class="attire" src="assets/${key}.webp?v=4.2" alt="${esc(data.alt)}">
+  <img class="attire" src="assets/${key}.webp?v=4.4" alt="${esc(data.alt)}">
   <h2>Traje do cortejo</h2><p>${esc(data.traje)}</p>
   ${data.detalhes.map(detail=>`<p>${esc(detail)}</p>`).join('')}
   ${data.calcado?`<p class="note">${esc(data.calcado)}</p>`:''}
@@ -43,7 +43,7 @@ async function init() {
  setupAudio(c.trilha);
  const views = {
   cover: () => `<div class="envelope"><div class="letter"><span class="script">${esc(c.casal)}</span></div><div class="envelope-top"></div><div class="envelope-bottom"></div><div class="envelope-seal"></div><p class="cover-phrase">Uma história de amor<br>escrita por Deus.</p><div class="cover-names">${title(esc(c.casal))}<p>${esc(c.data)}</p></div><button class="seal-hit" data-open aria-label="Abrir convite pelo lacre"></button><button class="open-label" data-open>Toque no lacre para abrir</button></div>`,
-  invitation: () => `<p class="eyebrow">Com a bênção de Deus e de nossas famílias</p>${title(esc(c.casal))}<img class="portrait" src="assets/foto.webp" width="600" height="900" alt="Maria e Kaio juntos"><blockquote>“${esc(c.versiculo)}”<cite>${esc(c.referencia)}</cite></blockquote><p>${esc(c.convite)}</p><div class="date"><span>${mes}</span><div><span>${semana}</span><strong>${dia}</strong><span>às ${esc(c.horarios.oficial)}</span></div><span>${ano}</span></div><p class="venue">${esc(c.local)}<br><small>${esc(c.localidade)}</small></p>${c.contador?'<p class="countdown" id="countdown" aria-label="Contagem regressiva para o casamento"></p>':''}<nav class="main-nav" aria-label="Menu do convite">${go('location','Como chegar','pin')}${external(c.rsvp,'Confirmar presença','check')}${go('gifts','Presentes','gift')}${go('guest-guide','Orientações','book')}</nav><p class="note">Confirme até ${esc(c.prazo)}${c.revisao?' · prazo provisório':''}.</p>${external(c.whatsapp,'Dificuldades? Fale pelo WhatsApp')}`,
+  invitation: () => `<p class="eyebrow">Com a bênção de Deus e de nossas famílias</p>${title(esc(c.casal))}<img class="portrait" src="${esc(c.foto)}" width="600" height="900" alt="Maria e Kaio juntos"><blockquote>“${esc(c.versiculo)}”<cite>${esc(c.referencia)}</cite></blockquote><p>${esc(c.convite)}</p><div class="date"><span>${mes}</span><div><span>${semana}</span><strong>${dia}</strong><span>às ${esc(c.horarios.oficial)}</span></div><span>${ano}</span></div><p class="venue">${esc(c.local)}<br><small>${esc(c.localidade)}</small></p>${c.contador?'<p class="countdown" id="countdown" aria-label="Contagem regressiva para o casamento"></p>':''}<nav class="main-nav" aria-label="Menu do convite">${go('location','Como chegar','pin')}${external(c.rsvp,'Confirmar presença','check')}${go('gifts','Presentes','gift')}${go('guest-guide','Orientações','book')}</nav><p class="note">Confirme até ${esc(c.prazo)}${c.prazoProvisorio?' · prazo provisório':''}.</p>${external(c.whatsapp,'Dificuldades? Fale pelo WhatsApp')}`,
   location: () => `${title('Local do casamento')}<p class="venue">${esc(c.local)}<br><small>Bairro ${esc(c.bairro)}<br>${esc(c.localidade)} · CEP ${esc(c.cep)}</small></p><p>${esc(c.data)} · às ${esc(c.horarios.oficial)}</p><aside class="arrival"><span class="medal">${icon('clock')}</span><h2>Chegue às ${esc(c.horarios.chegada)}</h2><p>${fill(c.pontualidade)}</p><p>A chácara tem uma única entrada.</p></aside><p>Escolha seu aplicativo de navegação.</p><nav class="maps" aria-label="Aplicativos de navegação">${[[c.maps,'Google Maps','maps.png'],[c.waze,'Waze','waze.svg']].map(([url,name,img])=>`<a class="nav" target="_blank" rel="noopener noreferrer" href="${esc(url)}"><span class="medal"><img src="assets/${img}" alt="" width="30" height="30"></span>${name}</a>`).join('')}</nav>${foot(home())}`,
   gifts: () => `${title('Sobre presentear','editorial')}<p class="eyebrow">Com carinho, para o nosso novo lar</p><p>${fill(c.presentes_intro)}</p><nav aria-label="Opções de presentes">${row('pix','Presentear via Pix','Uma contribuição com valor livre','qr')}${row('gift-list','Lista virtual de presentes','Escolha seu presente no Casar.com','gift')}${row('trousseau','Enxoval de casa nova','Sugestões de presentes físicos','home')}</nav><p class="signature">Com amor, ${esc(c.casal)}</p>${foot(home())}`,
   pix: () => `${title('Presentear via Pix')}<p>Escaneie o QR Code no aplicativo do seu banco e escolha o valor que desejar.</p><img class="qr" src="assets/pix.png" width="270" height="270" alt="QR Code Pix para presentear os noivos"><p class="eyebrow">Favorecido</p><p><strong>${esc(c.pix.titular)}</strong></p><p class="key">${esc(c.pix.chave)}</p><div class="copy-actions"><button type="button" data-copy="chave">Copiar chave Pix</button>${c.pixCodigo?'<button type="button" data-copy="payload">Copiar código Pix</button>':''}</div><p id="copy-status" role="status"></p><div id="copy-fallback" hidden><label for="pix-manual">Copiar manualmente</label><textarea rows="4" readonly id="pix-manual"></textarea></div><p class="note">Confira o nome do favorecido antes de concluir o pagamento.</p>${foot(gifts())}`,
@@ -52,7 +52,7 @@ async function init() {
   'guest-guide': () => `${title('Orientações')}<nav aria-label="Escolha as orientações">${row('guest-general','Todos os convidados','Informações para o dia da celebração','people')}${row('padrinhos','Padrinhos','Traje e orientações especiais','rings')}${row('madrinhas','Madrinhas','Traje e referências de tons','dress')}</nav>${foot(home())}`,
   padrinhos: () => special('padrinhos'),
   madrinhas: () => special('madrinhas'),
-  'guest-general': () => `${title('Orientações aos convidados')}<p>${fill(c.manual_intro)}</p><ol class="guide">${c.manual.map(([heading,body],i)=>`<li><span class="medal">${icon(['check','people','clock','dress','dress','dress','phone','rings'][i])}</span><div><h2>${esc(heading.split('—').at(-1).trim())}</h2><p>${fill(body.replace(/<\/?i>/g,''))}</p>${i===4&&c.orientacaoComplementarCortejo?`<p>${esc(c.orientacaoComplementarCortejo)}</p>`:''}${i===5?'<img src="assets/trajes.webp" width="900" height="600" alt="Três exemplos de traje esporte fino: camisa com alfaiataria, vestido midi e macacão"><p><strong>Masculino.</strong> Camisa social, calça de alfaiataria e calçados apropriados. Blazer e gravata opcionais.</p><p><strong>Feminino.</strong> Vestidos midi ou longos, conjuntos elegantes ou macacões de alfaiataria com calçados apropriados.</p>':''}</div></li>`).join('')}</ol><p class="script closing">${esc(c.casal)}</p>${foot(external(c.rsvp,'Confirmar presença'),external(c.whatsapp,'WhatsApp'),guideHome(),home())}`
+  'guest-general': () => `${title('Orientações aos convidados')}<p>${fill(c.manual_intro)}</p><ol class="guide">${c.manual.map(([heading,body],i)=>`<li><span class="medal">${icon(['check','people','clock','dress','dress','dress','phone','rings'][i])}</span><div><h2>${esc(heading.replace(/^\d+\s*—\s*/,''))}</h2><p>${fill(body.replace(/<\/?i>/g,''))}</p>${i===4&&c.orientacaoComplementarCortejo?`<p>${esc(c.orientacaoComplementarCortejo)}</p>`:''}${i===5?'<img src="assets/trajes.webp" width="900" height="600" alt="Três exemplos de traje esporte fino: camisa com alfaiataria, vestido midi e macacão"><p><strong>Sugestões para eles.</strong> Camisa social, calça de alfaiataria e calçados apropriados. Blazer e gravata opcionais.</p><p><strong>Sugestões para elas.</strong> Vestidos midi ou longos, conjuntos elegantes ou macacões de alfaiataria com calçados apropriados.</p>':''}</div></li>`).join('')}</ol><p class="script closing">${esc(c.casal)}</p>${foot(external(c.rsvp,'Confirmar presença'),external(c.whatsapp,'WhatsApp'),guideHome(),home())}`
  };
 
  let serial=0, current=null, opening=null, timer=null;
@@ -90,9 +90,10 @@ async function init() {
   const id=++serial;history.pushState({id},'',routeURL(route));render(route,id);
  }
  function handleHistory() {
-  const requested=readRoute(),route=valid(requested)?requested:'cover';
+  const requested=readRoute();
+  const route=requested==='trousseau/utilities'?'trousseau':valid(requested)?requested:'cover';
   const id=history.state?.id??++serial;
-  if(current?.route===route && current?.id===id) return;
+  if(current?.route===route && current?.id===id && requested===route) return;
   save();
   history.replaceState({id},'',routeURL(route));render(route,id,true);
  }
@@ -105,7 +106,7 @@ async function init() {
    const matches=catalog.filter(cat=>!select.value||cat.id===select.value).map(cat=>({...cat,itens:cat.itens.filter(item=>normalize(item.nome).includes(needle))})).filter(cat=>cat.itens.length);
    const count=matches.reduce((sum,cat)=>sum+cat.itens.length,0);
    app.querySelector('#result-count').textContent=count===1?'1 resultado':`${count} resultados`;
-   app.querySelector('#results').innerHTML=count?matches.map(cat=>`<section class="product-group"><h2>${esc(cat.nome)}</h2><ul>${cat.itens.map(item=>`<li data-item="${esc(item.id)}">${esc(item.nome)}</li>`).join('')}</ul></section>`).join(''):'<p>Nenhum produto encontrado. Tente outro termo ou limpe a pesquisa.</p>';
+   app.querySelector('#results').innerHTML=count?matches.map(cat=>`<section class="product-group"><h2>${esc(cat.nome)}</h2>${cat.observacao?`<p class="note">${esc(cat.observacao)}</p>`: ''}<ul>${cat.itens.map(item=>`<li data-item="${esc(item.id)}">${esc(item.nome)}</li>`).join('')}</ul></section>`).join(''):'<p>Nenhum produto encontrado. Tente outro termo ou limpe a pesquisa.</p>';
   };
   input.addEventListener('input',update);
   const changeCategory=route=>{const query=input.value;navigate(route);const next=app.querySelector('#search');next.value=query;next.dispatchEvent(new Event('input'));return next;};
